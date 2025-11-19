@@ -1,0 +1,29 @@
+{
+  "name": "stringify",
+  "description": "Convert any value to its JSON string representation",
+  "version": "0.0.1",
+  "kind": "wasm",
+  "manifest_version": 1,
+  "repository": "github.com/starthubhq/stringify",
+  "license": "MIT",
+  "inputs": [
+    {
+      "name": "value",
+      "type": "any",
+      "required": true,
+      "description": "Any value to stringify"
+    }
+  ],
+  "outputs": [
+    {
+      "name": "result",
+      "type": "string",
+      "required": true,
+      "description": "JSON string representation of the input value"
+    }
+  ],
+  "permissions": {},
+  "mirrors": [
+    "https://api.starthub.so/storage/v1/object/public/artifacts/std/stringify/0.0.1/artifact.zip"
+  ]
+}
